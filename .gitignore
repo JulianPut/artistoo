@@ -8,3 +8,8 @@ node_modules
 .idea
 .DS_store
 .external-ecmascript.js
+.oaklean
+.oaklean.local
+profiles/
+profiles_history/
+coverage/

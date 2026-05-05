@@ -9,6 +9,7 @@
 		"websocket": "^1.0.28"
 	},
 	"devDependencies": {
+		"@oaklean/profiler-jest-environment": "^0.1.7",
 		"esdoc2": "^2.1.5",
 		"esdoc2-standard-plugin": "^2.1.2",
 		"eslint": "^8.34.0",
